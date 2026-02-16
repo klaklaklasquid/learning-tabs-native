@@ -1,6 +1,15 @@
-import "../global.css";
-import { Stack } from "expo-router";
+import { Stack } from 'expo-router';
+import React from 'react';
+import { StatusBar } from 'react-native';
+import '../global.css';
 
 export default function RootLayout() {
-  return <Stack />;
+  return (
+    <React.Fragment>
+      <Stack>
+        <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+      </Stack>
+      <StatusBar barStyle={'default'} />
+    </React.Fragment>
+  );
 }
